@@ -1995,11 +1995,11 @@ function renderArchitecture(c) {
          ▼
 ┌─────────────────┐       1       * ┌─────────────────────────┐
 │     Company     ├─────────────────┤           Job           │
-│ ─────────────── │                 │ ─────────────────────── │
+│ ─────────────── │  (recruiterId)  │ ─────────────────────── │
 │ _id: ObjectId   │                 │ _id: ObjectId           │
 │ name: String    │                 │ title: String           │
-│ isVerified: Bool│                 │ companyId: ObjectId(FK) │
-│ recruiterId: FK │                 │ requiredSkills: Array   │
+│ isVerified: Bool│                 │ recruiterId: ObjId (FK) │
+│ submittedBy: FK │                 │ requiredSkills: Array   │
 └─────────────────┘                 │ salary: String          │
                                     └────────────┬────────────┘
                                                  │ 1
@@ -2009,8 +2009,8 @@ function renderArchitecture(c) {
                                     │ ─────────────────────── │
                                     │ _id: ObjectId           │
                                     │ jobId: ObjectId (FK)    │
-                                    │ applicantId: User (FK)  │
-                                    │ matchScore: Number (%)  │
+                                    │ studentId: ObjectId(FK) │
+                                    │ skillMatch, hiringProb% │
                                     │ status: Enum (pipeline) │
                                     │ appliedAt: Date         │
                                     └─────────────────────────┘
@@ -2028,11 +2028,11 @@ function renderArchitecture(c) {
                 <div style="padding:1.25rem;background:var(--bg-muted);border:1px solid var(--border-color);border-radius:10px;">
                     <div style="font-weight:700;font-size:0.95rem;color:#8b5cf6;margin-bottom:0.75rem;">🎓 Student Flow</div>
                     <ol style="margin:0;padding-left:1.25rem;font-size:0.8rem;color:var(--text-muted);line-height:1.8;">
-                        <li><strong>Register / Login:</strong> JWT session created.</li>
-                        <li><strong>Profile Setup:</strong> Add verified skills & bio.</li>
-                        <li><strong>Practice & Roadmaps:</strong> 630+ DSA/MCQ/Aptitude with debounced autosave.</li>
-                        <li><strong>Instant Retry:</strong> Retry wrong MCQ options & update score to Solved.</li>
-                        <li><strong>Job Apply:</strong> Real-time fuzzy skill match ranking.</li>
+                        <li><strong>Register / Login:</strong> JWT, OTP, or Google OAuth session.</li>
+                        <li><strong>Profile &amp; Resume:</strong> Verified skills, projects &amp; Overleaf A4 PDF.</li>
+                        <li><strong>Practice &amp; Streak:</strong> 630 Qs (Py 3 / Java 17 / C++ 20) + Daily Challenge.</li>
+                        <li><strong>Instant Retry:</strong> Retry wrong MCQ options &amp; track progress.</li>
+                        <li><strong>Job Apply &amp; Offers:</strong> 60/20/20 Hiring Probability &amp; offer response.</li>
                     </ol>
                 </div>
 

@@ -281,11 +281,13 @@
                 <div class="tech-card">
                     <h3 style="font-size: 1rem; color: var(--text-main); margin-bottom: 1rem;">Auth & Security</h3>
                     <div>
-                        <span class="tech-badge"><span>&lt;/&gt;</span> JWT (JSON Web Tokens)</span>
+                        <span class="tech-badge"><span>&lt;/&gt;</span> JWT (7-Day Tokens)</span>
                         <span class="tech-badge"><span>&lt;/&gt;</span> Admin Master Secret Key</span>
-                        <span class="tech-badge"><span>&lt;/&gt;</span> Role-Based Middleware</span>
-                        <span class="tech-badge"><span>&lt;/&gt;</span> Bcrypt Password Hashing</span>
+                        <span class="tech-badge"><span>&lt;/&gt;</span> RBAC & Sub-Admin Perms</span>
+                        <span class="tech-badge"><span>&lt;/&gt;</span> Bcrypt (12 Salt Rounds)</span>
+                        <span class="tech-badge"><span>&lt;/&gt;</span> 6-Digit Email OTP</span>
                         <span class="tech-badge"><span>&lt;/&gt;</span> Google OAuth 2.0</span>
+                        <span class="tech-badge"><span>&lt;/&gt;</span> Helmet & Rate Limit</span>
                     </div>
                 </div>
 
@@ -293,11 +295,11 @@
                     <h3 style="font-size: 1rem; color: var(--text-main); margin-bottom: 1rem;">Learning & Practice Engine</h3>
                     <div>
                         <span class="tech-badge"><span>&lt;/&gt;</span> 210 Coding Problems</span>
-                        <span class="tech-badge"><span>&lt;/&gt;</span> Multi-Language Solutions (Py/Java/C++)</span>
+                        <span class="tech-badge"><span>&lt;/&gt;</span> Python 3 · Java 17 · C++ 20 Judge</span>
                         <span class="tech-badge"><span>&lt;/&gt;</span> 210 CS Technical MCQs</span>
                         <span class="tech-badge"><span>&lt;/&gt;</span> 210 Aptitude Questions</span>
-                        <span class="tech-badge"><span>&lt;/&gt;</span> Fast Runtime Sandbox</span>
-                        <span class="tech-badge"><span>&lt;/&gt;</span> Dynamic Retry & Recalibration</span>
+                        <span class="tech-badge"><span>&lt;/&gt;</span> Daily Streak & Similar Q Engine</span>
+                        <span class="tech-badge"><span>&lt;/&gt;</span> Overleaf LaTeX / A4 PDF Resume</span>
                     </div>
                 </div>
 
@@ -393,10 +395,10 @@
 │       Modern Vanilla JS (ES6+) · Custom Responsive CSS3 · Dark/Light Multi-Theme        │
 │  ┌──────────────────────────┬──────────────────────────┬─────────────────────────────┐  │
 │  │      STUDENT PORTAL      │     RECRUITER SUITE      │       ADMIN DASHBOARD       │  │
-│  │ · 630+ Practice Bank     │ · Job Creation Pipeline  │ · Content Management (CRUD) │  │
-│  │ · Ace Code IDE (Autosave)│ · Company Verification   │ · User & Company Manager    │  │
-│  │ · Interactive MCQ Retry  │ · Ranked Candidates View │ · Platform Controls/Toggles │  │
-│  │ · Resume Builder & PDF   │ · Interview Scheduling   │ · System Health & Backups   │  │
+│  │ · 630 Problems (210x3)   │ · Job & Pipeline Suite   │ · 17 Management Sections    │  │
+│  │ · Py3 / Java17 / C++20   │ · AI Screening & Gaps    │ · Question CMS CRUD         │  │
+│  │ · Daily Streak Recomm.   │ · 1-5 Star Scorecards    │ · Company Verification      │  │
+│  │ · Overleaf A4 PDF Builder│ · Offer PDF & Funnels    │ · Health, Logs & CSV Export │  │
 │  └──────────────────────────┴──────────────────────────┴─────────────────────────────┘  │
 │                        Netlify Edge Proxy (_redirects -> /api/*)                        │
 └────────────────────────────────────────────┬────────────────────────────────────────────┘
@@ -404,12 +406,12 @@
                                              ▼
 ┌─────────────────────────────────────────────────────────────────────────────────────────┐
 │                             RENDER CLOUD BACKEND (NODE.JS)                              │
-│       Express 4 REST Architecture · Dynamic Routing · Multi-Role Middleware Guards       │
+│       Express 4 REST Architecture · Subprocess Code Judge · Role & Perms Middleware     │
 │  ┌────────────────────┬─────────────────────┬────────────────────┬───────────────────┐  │
-│  │   Auth & Security  │   Matching Engine   │  Questions & Prep  │   Notifications   │  │
-│  │ · JWT (7-Day Token)│ · 60% Skill Match   │ · 210 Coding Tests │ · In-App Alerts   │  │
-│  │ · Admin Secret Key │ · 20% Experience    │ · 210 Tech MCQs    │ · Email Dispatch  │  │
-│  │ · Google OAuth 2.0 │ · 20% Resume Score  │ · 210 Aptitude Qs  │ · Activity Audit  │  │
+│  │   Auth & Security  │   Matching Engine   │  Judge & Prep API  │   Admin & Alerts  │  │
+│  │ · JWT + Email OTP  │ · 60% Skill Match   │ · Python/Java/C++  │ · Role Alerts Hub │  │
+│  │ · Admin Secret Key │ · 20% Experience    │ · 630-Q JSON API   │ · Composite Rank  │  │
+│  │ · Google OAuth 2.0 │ · 20% Resume Score  │ · Company Roadmaps │ · Activity Audits │  │
 │  └────────────────────┴─────────────────────┴────────────────────┴───────────────────┘  │
 │                                      Mongoose ODM                                       │
 └────────────────────────────────────────────┬────────────────────────────────────────────┘
@@ -417,8 +419,8 @@
                                              ▼
 ┌─────────────────────────────────────────────────────────────────────────────────────────┐
 │                         MONGODB ATLAS (CLOUD DATABASE CLUSTER)                          │
-│   [Users] · [StudentProfiles] · [Jobs] · [Applications] · [Companies]                   │
-│   [PreparationPaths] · [Notifications] · [ActivityLogs] · [Resumes]                     │
+│   [Users] · [StudentProfiles] · [Companies] · [Jobs] · [Applications]                   │
+│   [Resumes] · [PreparationPaths] · [Notifications] · [ActivityLogs]                     │
 └─────────────────────────────────────────────────────────────────────────────────────────┘
                 </pre>
             </div>
@@ -445,28 +447,28 @@
     ├──────────────────────┤                        ├──────────────────────────┤
     │ + _id: ObjectId      │                        │ + _id: ObjectId          │
     │ + name: String       │                        │ + userId: ObjectId (FK)  │
-    │ + email: String      │                        │ + headline: String       │
-    │ + role: Enum         │                        │ + bio: String            │
-    │ + password: Hash     │                        │ + skills: Array&lt;String&gt;  │
-    │ + createdAt: Date    │                        │ + resumeUrl: String      │
-    ├──────────────────────┤                        │ + additionalDetails: JSON│
-    │ + generateToken()    │                        ├──────────────────────────┤
-    │ + comparePassword()  │                        │ + calcProfileStrength()  │
-    └──────────┬───────────┘                        └──────────────────────────┘
-               │
-               │ 1 : 0..1 (if recruiter)
-               ▼
+    │ + email: String      │                        │ + phone, location: Str   │
+    │ + role: Enum         │                        │ + education, experience  │
+    │ + permissions: Array │                        │ + skills: [{name,level}] │
+    │ + password: Hash     │                        │ + projects: Array&lt;Obj&gt;   │
+    │ + authProvider: Enum │                        │ + resumeUrl, resumeScore │
+    ├──────────────────────┤                        ├──────────────────────────┤
+    │ + comparePassword()  │                        │ + getCompletionPct()     │
+    │ + toJSON()           │                        └──────────────────────────┘
+    └────┬────────────┬────┘
+         │ 1 : 0..1   │ 1 : 1
+         ▼            └─────────────────────────────► [ Resume (template, data) ]
     ┌──────────────────────┐         1 : *          ┌──────────────────────────┐
-    │       Company        ├────────────────────────┤           Job            │
+    │       Company        │    (via recruiterId)   │           Job            │
     ├──────────────────────┤                        ├──────────────────────────┤
     │ + _id: ObjectId      │                        │ + _id: ObjectId          │
-    │ + name: String       │                        │ + title: String          │
-    │ + domain: String     │                        │ + companyId: ObjectId(FK)│
-    │ + isVerified: Boolean│                        │ + requiredSkills: Array  │
-    │ + recruiterId: FK    │                        │ + salary: String         │
-    ├──────────────────────┤                        │ + status: Enum           │
-    │ + verifyCompany()    │                        ├──────────────────────────┤
-    └──────────────────────┘                        │ + computeCandidateMatch()│
+    │ + name, website: Str │                        │ + recruiterId: ObjectId  │
+    │ + domain, size: Enum │                        │ + companyName: String    │
+    │ + verificationStatus │                        │ + title: String          │
+    │ + isVerified: Bool   │                        │ + requiredSkills: Array  │
+    │ + hiringProcess: Arr │                        │ + experienceRequired     │
+    │ + submittedBy: FK    │                        │ + location, salary: Str  │
+    └──────────────────────┘                        │ + status, applicantCount │
                                                     └────────────┬─────────────┘
                                                                  │ 1 : *
                                                                  ▼
@@ -474,17 +476,18 @@
     │     Notification     ├────────────────────────┤       Application        │
     ├──────────────────────┤                        ├──────────────────────────┤
     │ + _id: ObjectId      │                        │ + _id: ObjectId          │
-    │ + userId: FK         │                        │ + jobId: ObjectId (FK)   │
-    │ + title: String      │                        │ + applicantId: User (FK) │
-    │ + message: String    │                        │ + matchScore: Number (%) │
-    │ + isRead: Boolean    │                        │ + status: Enum (pipeline)│
-    └──────────────────────┘                        │ + appliedAt: Date        │
+    │ + targetUserId: FK   │                        │ + jobId, studentId (FKeys)│
+    │ + targetRole: Enum   │                        │ + skillMatch: Number (%) │
+    │ + title, message     │                        │ + hiringProbability: Num │
+    │ + readBy: [ObjectId] │                        │ + scorecard, aiScreening │
+    └──────────────────────┘                        │ + assignedAssessment     │
+                                                    │ + offerLetter, status    │
                                                     └──────────────────────────┘
                     </pre>
                 </div>
 
-                <!-- 8 Rich UML Entity Cards Grid -->
-                <h3 style="font-size: 1.15rem; color: var(--text-main); font-weight: 700; margin: 2rem 0 1.25rem;">📦 Entity Models & Attribute Specifications</h3>
+                <!-- 9 Rich UML Entity Cards Grid -->
+                <h3 style="font-size: 1.15rem; color: var(--text-main); font-weight: 700; margin: 2rem 0 1.25rem;">📦 All 9 Mongoose Entity Models & Attribute Specifications</h3>
                 
                 <div class="uml-grid">
                     
@@ -499,18 +502,20 @@
                             <li><span style="color:#0ea5e9;">+</span> _id: ObjectId</li>
                             <li><span style="color:#0ea5e9;">+</span> name: String</li>
                             <li><span style="color:#0ea5e9;">+</span> email: String (unique)</li>
-                            <li><span style="color:#0ea5e9;">+</span> password: String (hash)</li>
-                            <li><span style="color:#0ea5e9;">+</span> role: 'student'|'recruiter'|'admin'</li>
-                            <li><span style="color:#0ea5e9;">+</span> companyId: ObjectId?</li>
-                            <li><span style="color:#0ea5e9;">+</span> createdAt: Date</li>
+                            <li><span style="color:#0ea5e9;">+</span> password: String (bcrypt 12)</li>
+                            <li><span style="color:#0ea5e9;">+</span> authProvider: 'local'|'google'</li>
+                            <li><span style="color:#0ea5e9;">+</span> role: 'student'|'recruiter'|'admin'|'sub-admin'</li>
+                            <li><span style="color:#0ea5e9;">+</span> permissions: Array&lt;String&gt;</li>
+                            <li><span style="color:#0ea5e9;">+</span> companyId: ObjectId? (FK)</li>
+                            <li><span style="color:#0ea5e9;">+</span> isEmailVerified: Boolean</li>
                         </ul>
                         <div class="uml-section-title">Operations</div>
                         <ul class="uml-list">
-                            <li><span style="color:#10b981;">+</span> generateAuthToken(): JWT</li>
                             <li><span style="color:#10b981;">+</span> comparePassword(pwd): Bool</li>
+                            <li><span style="color:#10b981;">+</span> toJSON(): SafeUserObject</li>
                         </ul>
                         <div class="uml-rel-box">
-                            <strong>Associations:</strong> 1:1 StudentProfile · 1:0..1 Company · 1:* Applications
+                            <strong>Associations:</strong> 1:1 StudentProfile · 1:1 Resume · 1:0..1 Company · 1:* Applications
                         </div>
                     </div>
 
@@ -523,17 +528,19 @@
                         <div class="uml-section-title">Attributes</div>
                         <ul class="uml-list">
                             <li><span style="color:#0ea5e9;">+</span> _id: ObjectId</li>
-                            <li><span style="color:#0ea5e9;">+</span> userId: ObjectId (FK)</li>
-                            <li><span style="color:#0ea5e9;">+</span> headline: String</li>
-                            <li><span style="color:#0ea5e9;">+</span> bio: String</li>
-                            <li><span style="color:#0ea5e9;">+</span> skills: Array&lt;String&gt;</li>
-                            <li><span style="color:#0ea5e9;">+</span> education: Array&lt;Object&gt;</li>
+                            <li><span style="color:#0ea5e9;">+</span> userId: ObjectId (unique FK)</li>
+                            <li><span style="color:#0ea5e9;">+</span> phone: String</li>
+                            <li><span style="color:#0ea5e9;">+</span> education: String</li>
+                            <li><span style="color:#0ea5e9;">+</span> experience: String</li>
+                            <li><span style="color:#0ea5e9;">+</span> location: String</li>
                             <li><span style="color:#0ea5e9;">+</span> resumeUrl: String</li>
+                            <li><span style="color:#0ea5e9;">+</span> resumeScore: Number (0-100)</li>
+                            <li><span style="color:#0ea5e9;">+</span> skills: [{ name, level }]</li>
+                            <li><span style="color:#0ea5e9;">+</span> projects: [{ title, description, techStack }]</li>
                         </ul>
                         <div class="uml-section-title">Operations</div>
                         <ul class="uml-list">
-                            <li><span style="color:#10b981;">+</span> calculateProfileStrength(): %</li>
-                            <li><span style="color:#10b981;">+</span> extractSkillKeywords(): Array</li>
+                            <li><span style="color:#10b981;">+</span> getCompletionPercentage(): % (6 fields)</li>
                         </ul>
                         <div class="uml-rel-box">
                             <strong>Associations:</strong> Belongs to User (1:1)
@@ -549,20 +556,22 @@
                         <div class="uml-section-title">Attributes</div>
                         <ul class="uml-list">
                             <li><span style="color:#0ea5e9;">+</span> _id: ObjectId</li>
-                            <li><span style="color:#0ea5e9;">+</span> name: String</li>
-                            <li><span style="color:#0ea5e9;">+</span> website: String</li>
+                            <li><span style="color:#0ea5e9;">+</span> name, website, industry: String</li>
                             <li><span style="color:#0ea5e9;">+</span> domain: 'product'|'service'|'startup'</li>
+                            <li><span style="color:#0ea5e9;">+</span> size: 'startup'|'mid'|'enterprise'</li>
+                            <li><span style="color:#0ea5e9;">+</span> hrName, hrEmail, hrPhone: String</li>
+                            <li><span style="color:#0ea5e9;">+</span> verificationStatus: 'pending'|'approved'|'rejected'</li>
                             <li><span style="color:#0ea5e9;">+</span> isVerified: Boolean</li>
-                            <li><span style="color:#0ea5e9;">+</span> verificationStatus: Enum</li>
-                            <li><span style="color:#0ea5e9;">+</span> recruiterId: ObjectId (FK)</li>
+                            <li><span style="color:#0ea5e9;">+</span> hiringProcess: Array&lt;Round&gt;</li>
+                            <li><span style="color:#0ea5e9;">+</span> hiringCriteria: Object (minCgpa, etc.)</li>
+                            <li><span style="color:#0ea5e9;">+</span> submittedBy: ObjectId (FK User)</li>
                         </ul>
-                        <div class="uml-section-title">Operations</div>
+                        <div class="uml-section-title">Hooks</div>
                         <ul class="uml-list">
-                            <li><span style="color:#10b981;">+</span> verifyCompany(): Void</li>
-                            <li><span style="color:#10b981;">+</span> getActiveJobCount(): Number</li>
+                            <li><span style="color:#10b981;">+</span> pre('save'): sync isVerified flag</li>
                         </ul>
                         <div class="uml-rel-box">
-                            <strong>Associations:</strong> 1:* Jobs · Belongs to Recruiter (1:1)
+                            <strong>Associations:</strong> Submitted by Recruiter (FK) · Referenced by User.companyId
                         </div>
                     </div>
 
@@ -575,57 +584,79 @@
                         <div class="uml-section-title">Attributes</div>
                         <ul class="uml-list">
                             <li><span style="color:#0ea5e9;">+</span> _id: ObjectId</li>
-                            <li><span style="color:#0ea5e9;">+</span> title: String</li>
-                            <li><span style="color:#0ea5e9;">+</span> companyId: ObjectId (FK)</li>
+                            <li><span style="color:#0ea5e9;">+</span> recruiterId: ObjectId (FK User)</li>
                             <li><span style="color:#0ea5e9;">+</span> companyName: String</li>
+                            <li><span style="color:#0ea5e9;">+</span> title, description: String</li>
                             <li><span style="color:#0ea5e9;">+</span> requiredSkills: Array&lt;String&gt;</li>
-                            <li><span style="color:#0ea5e9;">+</span> salary: String</li>
-                            <li><span style="color:#0ea5e9;">+</span> status: 'active'|'closed'</li>
+                            <li><span style="color:#0ea5e9;">+</span> experienceRequired: String</li>
+                            <li><span style="color:#0ea5e9;">+</span> location, salary: String</li>
+                            <li><span style="color:#0ea5e9;">+</span> status: 'active'|'closed'|'draft'</li>
+                            <li><span style="color:#0ea5e9;">+</span> applicantCount: Number</li>
                         </ul>
-                        <div class="uml-section-title">Operations</div>
+                        <div class="uml-section-title">Indexes</div>
                         <ul class="uml-list">
-                            <li><span style="color:#10b981;">+</span> computeCandidateMatch(profile): %</li>
-                            <li><span style="color:#10b981;">+</span> closeJob(): Void</li>
+                            <li><span style="color:#10b981;">#</span> { recruiterId: 1 }, { status: 1, createdAt: -1 }</li>
                         </ul>
                         <div class="uml-rel-box">
-                            <strong>Associations:</strong> Belongs to Company (1:1) · 1:* Applications
+                            <strong>Associations:</strong> Posted by Recruiter (FK) · 1:* Applications
                         </div>
                     </div>
 
                     <!-- 5. Application -->
                     <div class="uml-card">
                         <div class="uml-card-header">
-                            <span class="uml-card-title">📄 Application</span>
+                            <span class="uml-card-title">📝 Application</span>
                             <span class="uml-card-tag">Pipeline Entity</span>
                         </div>
                         <div class="uml-section-title">Attributes</div>
                         <ul class="uml-list">
                             <li><span style="color:#0ea5e9;">+</span> _id: ObjectId</li>
-                            <li><span style="color:#0ea5e9;">+</span> jobId: ObjectId (FK Job)</li>
                             <li><span style="color:#0ea5e9;">+</span> studentId: ObjectId (FK User)</li>
-                            <li><span style="color:#0ea5e9;">+</span> matchScore: Number (0-100%)</li>
+                            <li><span style="color:#0ea5e9;">+</span> jobId: ObjectId (FK Job)</li>
+                            <li><span style="color:#0ea5e9;">+</span> skillMatch: Number (0-100)</li>
+                            <li><span style="color:#0ea5e9;">+</span> hiringProbability: Number (0-100)</li>
+                            <li><span style="color:#0ea5e9;">+</span> matchedSkills, missingSkills: Array</li>
                             <li><span style="color:#0ea5e9;">+</span> status: 'new'|'in-review'|'shortlisted'|'interview'|'selected'|'rejected'</li>
-                            <li><span style="color:#0ea5e9;">+</span> scorecard: Object (ratings, notes, decision)</li>
-                            <li><span style="color:#0ea5e9;">+</span> aiScreening: Object (fitScore, strengths, gaps)</li>
-                            <li><span style="color:#0ea5e9;">+</span> assignedAssessment: Object (challenge, dueDate, status)</li>
-                            <li><span style="color:#0ea5e9;">+</span> offerLetter: Object (salary, bonus, joinDate)</li>
-                            <li><span style="color:#0ea5e9;">+</span> appliedAt: Date</li>
+                            <li><span style="color:#0ea5e9;">+</span> interviewDate, meetingLink, roundName</li>
+                            <li><span style="color:#0ea5e9;">+</span> scorecard, aiScreening: Objects</li>
+                            <li><span style="color:#0ea5e9;">+</span> assignedAssessment, offerLetter: Objects</li>
                         </ul>
-                        <div class="uml-section-title">Operations</div>
+                        <div class="uml-section-title">Indexes & Constraints</div>
                         <ul class="uml-list">
-                            <li><span style="color:#10b981;">+</span> updateStatus(newStatus): Void</li>
-                            <li><span style="color:#10b981;">+</span> saveScorecard(ratings, notes, rec): Object</li>
-                            <li><span style="color:#10b981;">+</span> runAiScreening(autoShortlist): Object</li>
-                            <li><span style="color:#10b981;">+</span> assignCodingAssessment(questionId, days): Object</li>
-                            <li><span style="color:#10b981;">+</span> generateOfferLetter(salary, joinDate, bonus): Object</li>
-                            <li><span style="color:#10b981;">+</span> getFunnelAnalytics(): Object</li>
+                            <li><span style="color:#10b981;">#</span> Unique Index: { studentId: 1, jobId: 1 }</li>
                         </ul>
                         <div class="uml-rel-box">
-                            <strong>Associations:</strong> Ref Job (FK) · Ref User (FK) · Ref StudentProfile
+                            <strong>Associations:</strong> Ref Job (FK) · Ref User (FK)
                         </div>
                     </div>
 
-                    <!-- 6. PreparationPath -->
+                    <!-- 6. Resume -->
+                    <div class="uml-card">
+                        <div class="uml-card-header">
+                            <span class="uml-card-title">📑 Resume</span>
+                            <span class="uml-card-tag">Builder Model</span>
+                        </div>
+                        <div class="uml-section-title">Attributes</div>
+                        <ul class="uml-list">
+                            <li><span style="color:#0ea5e9;">+</span> _id: ObjectId</li>
+                            <li><span style="color:#0ea5e9;">+</span> userId: ObjectId (unique FK User)</li>
+                            <li><span style="color:#0ea5e9;">+</span> template: 'modern'|'classic'|'minimal'|'creative'</li>
+                            <li><span style="color:#0ea5e9;">+</span> data.fullName, email, phone, location</li>
+                            <li><span style="color:#0ea5e9;">+</span> data.title, summary</li>
+                            <li><span style="color:#0ea5e9;">+</span> data.experience[], education[]</li>
+                            <li><span style="color:#0ea5e9;">+</span> data.skills[], projects[]</li>
+                            <li><span style="color:#0ea5e9;">+</span> data.certifications[], languages[]</li>
+                        </ul>
+                        <div class="uml-section-title">Indexes</div>
+                        <ul class="uml-list">
+                            <li><span style="color:#10b981;">#</span> Unique Index: { userId: 1 }</li>
+                        </ul>
+                        <div class="uml-rel-box">
+                            <strong>Associations:</strong> Belongs to User (1:1)
+                        </div>
+                    </div>
+
+                    <!-- 7. PreparationPath -->
                     <div class="uml-card">
                         <div class="uml-card-header">
                             <span class="uml-card-title">📖 PreparationPath</span>
@@ -635,22 +666,19 @@
                         <ul class="uml-list">
                             <li><span style="color:#0ea5e9;">+</span> _id: ObjectId</li>
                             <li><span style="color:#0ea5e9;">+</span> companyName: String</li>
-                            <li><span style="color:#0ea5e9;">+</span> difficulty: 'Easy'|'Med'|'Hard'</li>
-                            <li><span style="color:#0ea5e9;">+</span> questionCount: Number</li>
-                            <li><span style="color:#0ea5e9;">+</span> topicCount: Number</li>
-                            <li><span style="color:#0ea5e9;">+</span> topics: Array&lt;String&gt;</li>
-                            <li><span style="color:#0ea5e9;">+</span> questions: Array&lt;Object&gt;</li>
-                        </ul>
-                        <div class="uml-section-title">Operations</div>
-                        <ul class="uml-list">
-                            <li><span style="color:#10b981;">+</span> getQuestionsByTopic(): Array</li>
+                            <li><span style="color:#0ea5e9;">+</span> difficulty: 'Easy'|'Medium'|'Hard'</li>
+                            <li><span style="color:#0ea5e9;">+</span> description, avgSalary: String</li>
+                            <li><span style="color:#0ea5e9;">+</span> questionCount, topicCount: Number</li>
+                            <li><span style="color:#0ea5e9;">+</span> roles: Array&lt;String&gt;</li>
+                            <li><span style="color:#0ea5e9;">+</span> topics: [{ title, items[], order }]</li>
+                            <li><span style="color:#0ea5e9;">+</span> questions: [{ question, answer, category, difficulty }]</li>
                         </ul>
                         <div class="uml-rel-box">
                             <strong>Associations:</strong> Managed by Admin Content CMS
                         </div>
                     </div>
 
-                    <!-- 7. Notification -->
+                    <!-- 8. Notification -->
                     <div class="uml-card">
                         <div class="uml-card-header">
                             <span class="uml-card-title">🔔 Notification</span>
@@ -659,23 +687,20 @@
                         <div class="uml-section-title">Attributes</div>
                         <ul class="uml-list">
                             <li><span style="color:#0ea5e9;">+</span> _id: ObjectId</li>
-                            <li><span style="color:#0ea5e9;">+</span> userId: ObjectId (FK)</li>
-                            <li><span style="color:#0ea5e9;">+</span> title: String</li>
-                            <li><span style="color:#0ea5e9;">+</span> message: String</li>
-                            <li><span style="color:#0ea5e9;">+</span> type: 'info'|'success'|'alert'</li>
-                            <li><span style="color:#0ea5e9;">+</span> isRead: Boolean</li>
+                            <li><span style="color:#0ea5e9;">+</span> type: 'announcement'|'alert'|'recommendation'|'system'</li>
+                            <li><span style="color:#0ea5e9;">+</span> title, message: String</li>
+                            <li><span style="color:#0ea5e9;">+</span> targetRole: 'all'|'student'|'recruiter'|'admin'</li>
+                            <li><span style="color:#0ea5e9;">+</span> targetUserId: ObjectId? (FK)</li>
+                            <li><span style="color:#0ea5e9;">+</span> readBy: Array&lt;ObjectId&gt;</li>
+                            <li><span style="color:#0ea5e9;">+</span> createdBy: ObjectId (FK User)</li>
                             <li><span style="color:#0ea5e9;">+</span> createdAt: Date</li>
                         </ul>
-                        <div class="uml-section-title">Operations</div>
-                        <ul class="uml-list">
-                            <li><span style="color:#10b981;">+</span> markAsRead(): Void</li>
-                        </ul>
                         <div class="uml-rel-box">
-                            <strong>Associations:</strong> Belongs to User (1:*)
+                            <strong>Associations:</strong> Targets Role or User (1:*)
                         </div>
                     </div>
 
-                    <!-- 8. ActivityLog -->
+                    <!-- 9. ActivityLog -->
                     <div class="uml-card">
                         <div class="uml-card-header">
                             <span class="uml-card-title">📋 ActivityLog</span>
@@ -684,15 +709,15 @@
                         <div class="uml-section-title">Attributes</div>
                         <ul class="uml-list">
                             <li><span style="color:#0ea5e9;">+</span> _id: ObjectId</li>
-                            <li><span style="color:#0ea5e9;">+</span> userId: ObjectId (FK)</li>
+                            <li><span style="color:#0ea5e9;">+</span> userId: ObjectId (FK User)</li>
                             <li><span style="color:#0ea5e9;">+</span> action: String</li>
                             <li><span style="color:#0ea5e9;">+</span> details: String</li>
-                            <li><span style="color:#0ea5e9;">+</span> ip: String</li>
-                            <li><span style="color:#0ea5e9;">+</span> timestamp: Date</li>
+                            <li><span style="color:#0ea5e9;">+</span> metadata: Mixed (JSON)</li>
+                            <li><span style="color:#0ea5e9;">+</span> createdAt: Date</li>
                         </ul>
-                        <div class="uml-section-title">Operations</div>
+                        <div class="uml-section-title">Indexes</div>
                         <ul class="uml-list">
-                            <li><span style="color:#10b981;">+</span> logSecurityEvent(): Void</li>
+                            <li><span style="color:#10b981;">#</span> { userId: 1, createdAt: -1 }, { action: 1 }</li>
                         </ul>
                         <div class="uml-rel-box">
                             <strong>Associations:</strong> Triggered by User (1:*)
@@ -714,57 +739,55 @@
                 <!-- 1. Student Workflow -->
                 <div style="margin-bottom: 2.5rem;">
                     <h3 style="font-size: 1.15rem; color: var(--text-main); font-weight: 700; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
-                        <span>🎓</span> 1. Student Journey & Practice Flow
+                        <span>🎓</span> 1. Student Journey, Streak & Offer Flow
                     </h3>
                     
                     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
                         <div class="flow-step-card">
                             <div class="flow-step-num" style="background: #3b82f6;">1</div>
                             <div>
-                                <div style="font-weight: 700; font-size: 0.9rem; color: var(--text-main);">Sign In & Profile</div>
-                                <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">Register account, configure verified technical skills and target roles.</div>
+                                <div style="font-weight: 700; font-size: 0.9rem; color: var(--text-main);">Auth & Profile Setup</div>
+                                <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">Login via JWT, Google OAuth, or Email OTP. Build skills, projects, and Overleaf LaTeX/PDF resume.</div>
                             </div>
                         </div>
                         <div class="flow-step-card">
                             <div class="flow-step-num" style="background: #8b5cf6;">2</div>
                             <div>
-                                <div style="font-weight: 700; font-size: 0.9rem; color: var(--text-main);">630+ Practice Bank</div>
-                                <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">Solve 210 DSA problems in Ace IDE + 210 CS MCQs + 210 Aptitude tests.</div>
+                                <div style="font-weight: 700; font-size: 0.9rem; color: var(--text-main);">630-Question Bank & Streak</div>
+                                <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">Solve 210 DSA problems (Python 3 / Java 17 / C++ 20), 210 MCQs & 210 Aptitude Qs with smart daily challenges.</div>
                             </div>
                         </div>
                         <div class="flow-step-card">
                             <div class="flow-step-num" style="background: #f59e0b;">3</div>
                             <div>
-                                <div style="font-weight: 700; font-size: 0.9rem; color: var(--text-main);">Autosave & Retry</div>
-                                <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">Real-time debounced editor save. Instant retry on wrong MCQ options.</div>
+                                <div style="font-weight: 700; font-size: 0.9rem; color: var(--text-main);">AI Match Preview & Apply</div>
+                                <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">Preview Hiring Probability (60/20/20) & skill gaps before applying in 1 click.</div>
                             </div>
                         </div>
                         <div class="flow-step-card">
                             <div class="flow-step-num" style="background: #10b981;">4</div>
                             <div>
-                                <div style="font-weight: 700; font-size: 0.9rem; color: var(--text-main);">AI Match & Apply</div>
-                                <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">Browse active jobs, view real-time skill match %, and apply in 1 click.</div>
+                                <div style="font-weight: 700; font-size: 0.9rem; color: var(--text-main);">Assessments & Job Offers</div>
+                                <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">Join Google Meet interviews, complete assigned coding tests, and accept/decline official offer letters.</div>
                             </div>
                         </div>
                     </div>
 
                     <div class="diagram-box">
                         <pre>
-[ Student Register / Login ] ──► [ Complete Profile & Skills ] ──► [ Choose Practice Mode ]
-                                                                               │
-         ┌─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────┐
-         ▼                                                             ▼                                                               ▼
-[ Coding IDE (210 DSA) ]                                    [ Tech MCQ Quiz (210 Qs) ]                                     [ Aptitude Tests (210 Qs) ]
-         │                                                             │                                                               │
-[ Real-time Code Autosave ]                                 [ Instant Retry on Wrong Choice ]                              [ Instant Retry on Wrong Choice ]
-         │                                                             │                                                               │
-         └─────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────────────┘
-                                                                       ▼
-                                                    [ Track Solved Progress & Badges ]
-                                                                       │
-                                                    [ Browse Jobs with AI Skill Match % ]
-                                                                       │
-                                                    [ 1-Click Apply & Interview Alerts ]
+[ Student Login / OTP / OAuth ] ──► [ Profile & Overleaf PDF Resume ] ──► [ Daily Coding Streak Widget ]
+                                                                                      │
+         ┌────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────┐
+         ▼                                                                    ▼                                                  ▼
+[ Ace IDE (210 DSA: Py/Java/C++) ]                             [ Tech MCQ Quiz (210 Qs) ]                             [ Aptitude Tests (210 Qs) ]
+         │                                                                    │                                                  │
+[ Live Subprocess Judge + Streak ]                             [ Instant Retry + Explanations ]                      [ Timed Mock Exam Engine ]
+         │                                                                    │                                                  │
+         └────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────────┘
+                                                                              ▼
+                                                  [ Browse Jobs ──► GET /api/applications/preview/:jobId ]
+                                                                              │
+                                                  [ 1-Click Apply ──► Meet / Assessment / Offer Alerts ]
                         </pre>
                     </div>
                 </div>
@@ -772,7 +795,7 @@
                 <!-- 2. Recruiter Workflow -->
                 <div style="margin-bottom: 2.5rem;">
                     <h3 style="font-size: 1.15rem; color: var(--text-main); font-weight: 700; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
-                        <span>🏢</span> 2. Recruiter Hiring & Pipeline Lifecycle
+                        <span>🏢</span> 2. Recruiter Hiring & Intelligence Lifecycle
                     </h3>
 
                     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
@@ -780,37 +803,37 @@
                             <div class="flow-step-num" style="background: #ec4899;">1</div>
                             <div>
                                 <div style="font-weight: 700; font-size: 0.9rem; color: var(--text-main);">Company Verification</div>
-                                <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">Submit company registration, verified automatically or by admin.</div>
+                                <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">Submit company profile, HR contact details, hiring process rounds, and registration proof.</div>
                             </div>
                         </div>
                         <div class="flow-step-card">
                             <div class="flow-step-num" style="background: #3b82f6;">2</div>
                             <div>
-                                <div style="font-weight: 700; font-size: 0.9rem; color: var(--text-main);">Post Job Openings</div>
-                                <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">Define required skills, experience level, salary range, and job perks.</div>
+                                <div style="font-weight: 700; font-size: 0.9rem; color: var(--text-main);">AI Screen & Candidate Rank</div>
+                                <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">Auto-rank applicants (60/20/20), run AI resume screening & auto-shortlist, or dispatch coding tests.</div>
                             </div>
                         </div>
                         <div class="flow-step-card">
                             <div class="flow-step-num" style="background: #8b5cf6;">3</div>
                             <div>
-                                <div style="font-weight: 700; font-size: 0.9rem; color: var(--text-main);">AI-Ranked Candidates</div>
-                                <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">Candidates ranked automatically: 60% Skill + 20% Exp + 20% Resume.</div>
+                                <div style="font-weight: 700; font-size: 0.9rem; color: var(--text-main);">Meet & 1-5 Star Scorecards</div>
+                                <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">Schedule interviews with Google Meet links and evaluate DSA, SysDesign, Comm & Culture ratings.</div>
                             </div>
                         </div>
                         <div class="flow-step-card">
                             <div class="flow-step-num" style="background: #10b981;">4</div>
                             <div>
-                                <div style="font-weight: 700; font-size: 0.9rem; color: var(--text-main);">Interview Scheduler</div>
-                                <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">Schedule interviews directly with integrated Google Meet links.</div>
+                                <div style="font-weight: 700; font-size: 0.9rem; color: var(--text-main);">Offer Letters & Funnel Metrics</div>
+                                <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">Generate formal offer letters with salary/bonus terms & track 5-stage conversion funnel.</div>
                             </div>
                         </div>
                     </div>
 
                     <div class="diagram-box">
                         <pre>
-[ Recruiter Registration ] ──► [ Admin Company Verification ] ──► [ Post Job with Skill Tags ]
-                                                                                │
-[ Final Status: Selected / Rejected ] ◄── [ Schedule Google Meet Interview ] ◄── [ AI Match Ranking (60/20/20) ] ◄── [ Candidates Apply ]
+[ Recruiter Auth ] ──► [ Company Verification ] ──► [ Post Job ] ──► [ Ranked Pipeline + AI Screening ]
+                                                                                 │
+[ Offer Letter PDF ] ◄── [ 1-5 Star Scorecard ] ◄── [ Google Meet Interview ] ◄── [ Coding Assessment Dispatch ]
                         </pre>
                     </div>
                 </div>
@@ -818,18 +841,19 @@
                 <!-- 3. Admin Workflow -->
                 <div>
                     <h3 style="font-size: 1.15rem; color: var(--text-main); font-weight: 700; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
-                        <span>🛡️</span> 3. Admin Management & Content Control
+                        <span>🛡️</span> 3. Admin Management, Analytics & Content Control
                     </h3>
 
                     <div class="diagram-box">
                         <pre>
-[ Master Secret Key Login ] ──► [ Admin Dashboard & System Health ]
-                                              │
-               ┌──────────────────────────────┼──────────────────────────────┐
-               ▼                              ▼                              ▼
-    [ Verify Companies ]         [ Question Content CMS CRUD ]     [ Platform Toggles & Backups ]
-    • Grant posting access       • Add/Edit 630+ Practice Qs       • Auto-approve toggles
-    • Audit employer domain      • Curate Company Roadmaps         • Memory/Ping & CSV Export
+[ Secret Key Admin Login ] ──► [ 17-Section Admin Dashboard & Sub-Admin RBAC ]
+                                               │
+        ┌──────────────────────────────────────┼──────────────────────────────────────┐
+        ▼                                      ▼                                      ▼
+[ Users & Companies ]                [ Content CMS (CRUD) ]               [ Diagnostics & Exports ]
+• Verify pending companies           • 630 Questions (Py/Java/C++)        • Live Node Heap/DB ping
+• Assign sub-admin permissions       • Company PreparationPaths           • ActivityLog security audit
+• Bulk/targeted notifications        • Top Performers Leaderboard         • CSV Export (Users/Apps/Perf)
                         </pre>
                     </div>
                 </div>
@@ -839,86 +863,107 @@
         <!-- Database Schema Tab -->
         <div id="tab-schema" class="tab-content" style="display: none;">
             <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2.5rem;">
-                <h2 style="font-size: 1.5rem; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 2rem;">
-                    <span style="color: var(--primary);">🛢</span> Database Schema
+                <h2 style="font-size: 1.5rem; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                    <span style="color: var(--primary);">🛢️</span> MongoDB Atlas Database Schema (9 Collections)
                 </h2>
-                <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Core collections used in MongoDB:</p>
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
-                    <div style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.5rem;">
-                        <h3 style="font-weight: 600; margin-bottom: 0.5rem;">Users</h3>
-                        <p style="font-size: 0.875rem; color: var(--text-muted);">_id, name, email, password, role (student/recruiter/admin), createdAt</p>
+                <p style="color: var(--text-muted); margin-bottom: 1.75rem;">Verified Mongoose schemas, subdocuments, enums, and compound indexes in <code>server/models/</code>:</p>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem;">
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem; background: var(--bg-muted);">
+                        <h3 style="font-weight: 700; margin: 0 0 0.5rem; font-size: 1rem; color: var(--text-main);">1. Users (<code>User.js</code>)</h3>
+                        <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.6; margin: 0;"><code>_id</code>, <code>name</code>, <code>email</code> (unique), <code>password</code> (bcrypt 12), <code>googleId</code>, <code>avatar</code>, <code>authProvider</code> ('local'|'google'), <code>role</code> ('student'|'recruiter'|'admin'|'sub-admin'), <code>permissions[]</code>, <code>companyId</code>, <code>isEmailVerified</code>, <code>emailOtp</code>, <code>emailOtpExpires</code>, <code>lastLogin</code>, <code>createdAt</code>.</p>
                     </div>
-                    <div style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.5rem;">
-                        <h3 style="font-weight: 600; margin-bottom: 0.5rem;">Jobs</h3>
-                        <p style="font-size: 0.875rem; color: var(--text-muted);">_id, title, company, requiredSkills, description, location, salary, postedBy</p>
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem; background: var(--bg-muted);">
+                        <h3 style="font-weight: 700; margin: 0 0 0.5rem; font-size: 1rem; color: var(--text-main);">2. StudentProfiles (<code>StudentProfile.js</code>)</h3>
+                        <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.6; margin: 0;"><code>_id</code>, <code>userId</code> (unique FK), <code>phone</code>, <code>education</code>, <code>experience</code>, <code>location</code>, <code>resumeUrl</code>, <code>resumeScore</code> (0-100), <code>skills[{name, level}]</code>, <code>projects[{title, description, techStack}]</code>, <code>additionalDetails</code> (Mixed), <code>updatedAt</code>.</p>
                     </div>
-                    <div style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.5rem;">
-                        <h3 style="font-weight: 600; margin-bottom: 0.5rem;">Profiles</h3>
-                        <p style="font-size: 0.875rem; color: var(--text-muted);">_id, userId, bio, skills, education, experience, resumeLink</p>
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem; background: var(--bg-muted);">
+                        <h3 style="font-weight: 700; margin: 0 0 0.5rem; font-size: 1rem; color: var(--text-main);">3. Companies (<code>Company.js</code>)</h3>
+                        <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.6; margin: 0;"><code>_id</code>, <code>name</code>, <code>website</code>, <code>domain</code> ('product'|'service'|'startup'), <code>industry</code>, <code>size</code>, <code>headquarter</code>, <code>hrName</code>, <code>hrEmail</code>, <code>hrPhone</code>, <code>registrationNumber</code>, <code>verificationStatus</code> ('pending'|'approved'|'rejected'), <code>isVerified</code>, <code>hiringProcess[]</code>, <code>hiringCriteria</code>, <code>submittedBy</code>.</p>
                     </div>
-                    <div style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.5rem;">
-                        <h3 style="font-weight: 600; margin-bottom: 0.5rem;">Applications</h3>
-                        <p style="font-size: 0.875rem; color: var(--text-muted);">_id, jobId, studentId, status, matchScore, matchedSkills, missingSkills, appliedAt, <strong>scorecard</strong> (dsaRating, sysDesign, comm, rec, notes), <strong>aiScreening</strong> (fitScore, strengths, gaps), <strong>assignedAssessment</strong> (challenge, dueDate, status), <strong>offerLetter</strong> (salary, bonus, joinDate, status)</p>
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem; background: var(--bg-muted);">
+                        <h3 style="font-weight: 700; margin: 0 0 0.5rem; font-size: 1rem; color: var(--text-main);">4. Jobs (<code>Job.js</code>)</h3>
+                        <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.6; margin: 0;"><code>_id</code>, <code>recruiterId</code> (FK User), <code>companyName</code>, <code>title</code>, <code>description</code>, <code>requiredSkills[]</code>, <code>experienceRequired</code>, <code>location</code>, <code>salary</code>, <code>status</code> ('active'|'closed'|'draft'), <code>applicantCount</code>, <code>createdAt</code>. Indexed by <code>recruiterId</code> and <code>{status, createdAt}</code>.</p>
+                    </div>
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem; background: var(--bg-muted);">
+                        <h3 style="font-weight: 700; margin: 0 0 0.5rem; font-size: 1rem; color: var(--text-main);">5. Applications (<code>Application.js</code>)</h3>
+                        <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.6; margin: 0;"><code>_id</code>, <code>studentId</code>, <code>jobId</code> (unique pair), <code>skillMatch</code>, <code>hiringProbability</code>, <code>matchedSkills[]</code>, <code>missingSkills[]</code>, <code>status</code>, <code>interviewDate</code>, <code>meetingLink</code>, <code>roundName</code>, <code>scorecard</code>, <code>aiScreening</code>, <code>assignedAssessment</code>, <code>offerLetter</code>, <code>appliedAt</code>.</p>
+                    </div>
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem; background: var(--bg-muted);">
+                        <h3 style="font-weight: 700; margin: 0 0 0.5rem; font-size: 1rem; color: var(--text-main);">6. Resumes (<code>Resume.js</code>)</h3>
+                        <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.6; margin: 0;"><code>_id</code>, <code>userId</code> (unique FK), <code>template</code> ('modern'|'classic'|'minimal'|'creative'), <code>data</code> (<code>fullName</code>, <code>email</code>, <code>phone</code>, <code>location</code>, <code>title</code>, <code>summary</code>, <code>experience[]</code>, <code>education[]</code>, <code>skills[]</code>, <code>projects[]</code>, <code>certifications[]</code>, <code>languages[]</code>).</p>
+                    </div>
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem; background: var(--bg-muted);">
+                        <h3 style="font-weight: 700; margin: 0 0 0.5rem; font-size: 1rem; color: var(--text-main);">7. PreparationPaths (<code>PreparationPath.js</code>)</h3>
+                        <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.6; margin: 0;"><code>_id</code>, <code>companyName</code>, <code>difficulty</code> ('Easy'|'Medium'|'Hard'), <code>description</code>, <code>questionCount</code>, <code>topicCount</code>, <code>avgSalary</code>, <code>roles[]</code>, <code>topics[{title, items[], order}]</code>, <code>questions[{question, answer, category, difficulty}]</code>.</p>
+                    </div>
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem; background: var(--bg-muted);">
+                        <h3 style="font-weight: 700; margin: 0 0 0.5rem; font-size: 1rem; color: var(--text-main);">8. Notifications (<code>Notification.js</code>)</h3>
+                        <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.6; margin: 0;"><code>_id</code>, <code>type</code> ('announcement'|'alert'|'recommendation'|'system'), <code>title</code>, <code>message</code>, <code>targetRole</code> ('all'|'student'|'recruiter'|'admin'), <code>targetUserId</code>, <code>readBy[]</code>, <code>createdBy</code>, <code>createdAt</code>.</p>
+                    </div>
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem; background: var(--bg-muted);">
+                        <h3 style="font-weight: 700; margin: 0 0 0.5rem; font-size: 1rem; color: var(--text-main);">9. ActivityLogs (<code>ActivityLog.js</code>)</h3>
+                        <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.6; margin: 0;"><code>_id</code>, <code>userId</code> (FK User), <code>action</code>, <code>details</code>, <code>metadata</code> (Mixed JSON), <code>createdAt</code>. Indexed by <code>{userId, createdAt}</code> and <code>action</code> for security audit trails.</p>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- Edge Functions Tab -->
+        <!-- Edge Functions & API Services Tab -->
         <div id="tab-functions" class="tab-content" style="display: none;">
             <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2.5rem;">
-                <h2 style="font-size: 1.5rem; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 2rem;">
-                    <span style="color: var(--primary);">⚡</span> Edge Functions & API Services (88+ REST Endpoints)
+                <h2 style="font-size: 1.5rem; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                    <span style="color: var(--primary);">⚡</span> Backend REST API Services (11 Route Modules)
                 </h2>
+                <p style="color: var(--text-muted); margin-bottom: 1.75rem; font-size: 0.9rem;">Verified endpoints mounted in <code>server/server.js</code> under Express 4 with JWT & RBAC guards.</p>
                 <div style="display: flex; flex-direction: column; gap: 1rem;">
-                    <div style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.5rem;">
-                        <h3 style="font-weight: 600; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
-                            <span style="background: #e0e7ff; color: #4338ca; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem;">POST</span> 
-                            /api/match
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem;">
+                        <h3 style="font-weight: 600; margin: 0 0 0.5rem; display: flex; align-items: center; gap: 0.5rem; font-size: 1rem;">
+                            <span style="background: #dcfce7; color: #15803d; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.72rem;">GET / POST</span> 
+                            /api/applications/preview/:jobId &amp; /api/applications
                         </h3>
-                        <p style="font-size: 0.875rem; color: var(--text-muted);">Calculates the skill match score between a student profile and a job listing in real-time.</p>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">Calculates live Skill Match %, Experience Score, Resume Completeness, and 60/20/20 Hiring Probability before applying or upon application submission.</p>
                     </div>
-                    <div style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.5rem;">
-                        <h3 style="font-weight: 600; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
-                            <span style="background: #e0e7ff; color: #4338ca; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem;">POST</span> 
-                            /api/applications/:id/scorecard
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem;">
+                        <h3 style="font-weight: 600; margin: 0 0 0.5rem; display: flex; align-items: center; gap: 0.5rem; font-size: 1rem;">
+                            <span style="background: #e0e7ff; color: #4338ca; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.72rem;">POST</span> 
+                            /api/execute
                         </h3>
-                        <p style="font-size: 0.875rem; color: var(--text-muted);">Saves structured 1-5 star ratings across DSA, System Design, Communication, and records hiring decisions with interviewer feedback.</p>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">Runs live isolated code execution for <code>python</code> (Python 3), <code>java</code> (Java 17), and <code>c_cpp</code> (C++ 20) with 4.0s TLE protection and <code>diagnose()</code> error analysis.</p>
                     </div>
-                    <div style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.5rem;">
-                        <h3 style="font-weight: 600; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
-                            <span style="background: #e0e7ff; color: #4338ca; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem;">POST</span> 
-                            /api/applications/:id/ai-screening
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem;">
+                        <h3 style="font-weight: 600; margin: 0 0 0.5rem; display: flex; align-items: center; gap: 0.5rem; font-size: 1rem;">
+                            <span style="background: #e0e7ff; color: #4338ca; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.72rem;">POST</span> 
+                            /api/applications/:id/ai-screening &amp; /:id/scorecard
                         </h3>
-                        <p style="font-size: 0.875rem; color: var(--text-muted);">Executes automated AI resume screening against job requisitions, computes fit score %, flags skill gaps, and optionally auto-shortlists.</p>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">Executes AI resume screening (<code>0.6 × skillMatch + 0.4 × resumeScore</code>) with optional auto-shortlist, and saves 1-5 star interview scorecards across 4 criteria.</p>
                     </div>
-                    <div style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.5rem;">
-                        <h3 style="font-weight: 600; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
-                            <span style="background: #e0e7ff; color: #4338ca; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem;">POST</span> 
-                            /api/applications/:id/assign-assessment
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem;">
+                        <h3 style="font-weight: 600; margin: 0 0 0.5rem; display: flex; align-items: center; gap: 0.5rem; font-size: 1rem;">
+                            <span style="background: #e0e7ff; color: #4338ca; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.72rem;">POST</span> 
+                            /api/applications/:id/assign-assessment &amp; /:id/generate-offer &amp; /:id/offer-response
                         </h3>
-                        <p style="font-size: 0.875rem; color: var(--text-muted);">Dispatches coding challenges directly from HirePrep's 210-problem library to candidate with automated notifications and deadline tracking.</p>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">Dispatches coding tests from the 210-problem bank, generates formal employment offer letters with printable PDF view, and lets students accept or decline offers.</p>
                     </div>
-                    <div style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.5rem;">
-                        <h3 style="font-weight: 600; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
-                            <span style="background: #e0e7ff; color: #4338ca; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem;">POST</span> 
-                            /api/applications/:id/generate-offer
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem;">
+                        <h3 style="font-weight: 600; margin: 0 0 0.5rem; display: flex; align-items: center; gap: 0.5rem; font-size: 1rem;">
+                            <span style="background: #dcfce7; color: #15803d; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.72rem;">GET</span> 
+                            /api/applications/job/:jobId/recommended &amp; /recruiter/funnel-analytics
                         </h3>
-                        <p style="font-size: 0.875rem; color: var(--text-muted);">Generates official employment offer letter with salary, bonus, and joining terms, plus a printable PDF view and candidate celebration alert.</p>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">Auto-recommends top 10 platform candidates per job ranked by Hiring Probability, and aggregates 5-stage conversion rates and time-to-hire analytics.</p>
                     </div>
-                    <div style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.5rem;">
-                        <h3 style="font-weight: 600; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
-                            <span style="background: #dcfce3; color: #15803d; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem;">GET</span> 
-                            /api/applications/recruiter/funnel-analytics
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem;">
+                        <h3 style="font-weight: 600; margin: 0 0 0.5rem; display: flex; align-items: center; gap: 0.5rem; font-size: 1rem;">
+                            <span style="background: #dcfce7; color: #15803d; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.72rem;">GET / PUT</span> 
+                            /api/preparation, /api/questions, /api/profile, /api/resume
                         </h3>
-                        <p style="font-size: 0.875rem; color: var(--text-muted);">Aggregates multi-stage pipeline conversion rates, time-to-hire metrics, candidate sourcing channels, and talent competency pool distribution.</p>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">Serves the 630-question database (<code>210 coding + 210 MCQ + 210 aptitude</code>), company preparation roadmaps, student skills/resume uploads (Multer), and Resume Builder storage.</p>
                     </div>
-                    <div style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.5rem;">
-                        <h3 style="font-weight: 600; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
-                            <span style="background: #dcfce3; color: #15803d; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem;">GET</span> 
-                            /api/prep-data
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem;">
+                        <h3 style="font-weight: 600; margin: 0 0 0.5rem; display: flex; align-items: center; gap: 0.5rem; font-size: 1rem;">
+                            <span style="background: #fef3c7; color: #b45309; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.72rem;">ADMIN / AUTH</span> 
+                            /api/auth/* &amp; /api/admin/*
                         </h3>
-                        <p style="font-size: 0.875rem; color: var(--text-muted);">Fetches company-specific preparation modules, questions, and roadmaps.</p>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">Authentication (<code>/register</code>, <code>/login</code>, <code>/send-verification-otp</code>, <code>/verify-email-otp</code>, <code>/google</code>, <code>/admin-login</code>) and Admin CMS (<code>/matching-logic</code>, <code>/top-performers</code>, <code>/companies/:id/verify</code>, <code>/questions</code>, <code>/site-health</code>, <code>/export/*</code>).</p>
                     </div>
                 </div>
             </div>
@@ -926,31 +971,112 @@
 
         <!-- Algorithms Tab -->
         <div id="tab-algorithms" class="tab-content" style="display: none;">
-            <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2.5rem; margin-bottom: 2.5rem;">
-                <h2 style="font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem;">Skill Matching Algorithm</h2>
-                <span style="display: inline-block; background: #f1f5f9; padding: 0.2rem 0.8rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #64748b; margin-bottom: 1.5rem;">Sunny's Module</span>
-                <div style="background: #fef2f2; border: 1px solid #fecaca; border-radius: 8px; padding: 1rem 1.5rem; color: #ef4444; font-family: monospace; font-size: 0.875rem; margin-bottom: 1.5rem;">
-                    Match % = (Σ skill_scores / required_skills.length) × 100
+            <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2rem 2.5rem; margin-bottom: 1.5rem;">
+                <h2 style="font-size: 1.45rem; font-weight: 700; margin: 0 0 0.5rem; color: var(--text-main);">1. Skill Matching Algorithm</h2>
+                <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.25rem;">
+                    <span style="display: inline-block; background: var(--bg-muted); border: 1px solid var(--border-color); padding: 0.2rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: var(--text-muted);">Sunny's Module</span>
+                    <span style="display: inline-block; background: rgba(59,130,246,0.1); padding: 0.2rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #3b82f6; font-family: 'Fira Code', monospace;">server/utils/matchingAlgorithm.js → calculateSkillMatch()</span>
                 </div>
-                <ul style="list-style-type: none; padding: 0; color: var(--text-muted); font-size: 0.875rem; line-height: 2;">
-                    <li><span style="color: #ef4444; margin-right: 0.5rem;">▪</span> Exact match: 1.0 score (e.g., 'React' = 'React')</li>
-                    <li><span style="color: #ef4444; margin-right: 0.5rem;">▪</span> Partial match: 0.6 score (e.g., 'React.js' contains 'React')</li>
-                    <li><span style="color: #ef4444; margin-right: 0.5rem;">▪</span> Alias match: 0.4 score (e.g., 'JS' ↔ 'JavaScript')</li>
-                    <li><span style="color: #ef4444; margin-right: 0.5rem;">▪</span> Supports 15+ alias groups (TypeScript ↔ TS, Python ↔ Py, etc.)</li>
+                <div style="background: rgba(249,115,22,0.08); border: 1px solid rgba(249,115,22,0.28); border-radius: 8px; padding: 1rem 1.5rem; color: var(--primary); font-family: 'Fira Code', monospace; font-size: 0.875rem; margin-bottom: 1.25rem; font-weight: 600;">
+                    Skill Match % = Math.round((matchedSkills.length / requiredSkills.length) × 100)
+                </div>
+                <ul style="list-style-type: none; padding: 0; color: var(--text-muted); font-size: 0.875rem; line-height: 1.9; margin: 0;">
+                    <li><span style="color: var(--primary); margin-right: 0.5rem;">▪</span> <strong>Empty Requirements Guard:</strong> If a job specifies 0 required skills, automatically returns <code>100%</code>.</li>
+                    <li><span style="color: var(--primary); margin-right: 0.5rem;">▪</span> <strong>Bidirectional Normalized Inclusion:</strong> Normalizes skills with <code>.toLowerCase().trim()</code> and matches whenever <code>ss === req || ss.includes(req) || req.includes(ss)</code>.</li>
+                    <li><span style="color: var(--primary); margin-right: 0.5rem;">▪</span> <strong>Binary Per-Skill Accounting:</strong> Each required skill is classified cleanly into either <code>matchedSkills[]</code> or <code>missingSkills[]</code> for candidate skill-gap display.</li>
                 </ul>
             </div>
 
-            <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2.5rem;">
-                <h2 style="font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem;">Hiring Probability Formula</h2>
-                <span style="display: inline-block; background: #f1f5f9; padding: 0.2rem 0.8rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #64748b; margin-bottom: 1.5rem;">Sunny's Module</span>
-                <div style="background: #fef2f2; border: 1px solid #fecaca; border-radius: 8px; padding: 1rem 1.5rem; color: #ef4444; font-family: monospace; font-size: 0.875rem; margin-bottom: 1.5rem;">
-                    Score = (Skill Match × 60%) + (Resume Score × 25%) + 15% base
+            <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2rem 2.5rem; margin-bottom: 1.5rem;">
+                <h2 style="font-size: 1.45rem; font-weight: 700; margin: 0 0 0.5rem; color: var(--text-main);">2. Hiring Probability Formula &amp; Sub-Scores</h2>
+                <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.25rem;">
+                    <span style="display: inline-block; background: var(--bg-muted); border: 1px solid var(--border-color); padding: 0.2rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: var(--text-muted);">Sunny's Module</span>
+                    <span style="display: inline-block; background: rgba(59,130,246,0.1); padding: 0.2rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #3b82f6; font-family: 'Fira Code', monospace;">calculateHiringProbability() · /api/admin/matching-logic</span>
                 </div>
-                <ul style="list-style-type: none; padding: 0; color: var(--text-muted); font-size: 0.875rem; line-height: 2;">
-                    <li><span style="color: #ef4444; margin-right: 0.5rem;">▪</span> Skill component: match_percentage × 0.6</li>
-                    <li><span style="color: #ef4444; margin-right: 0.5rem;">▪</span> Resume component: resume_score × 0.25</li>
-                    <li><span style="color: #ef4444; margin-right: 0.5rem;">▪</span> Base probability: 15% (floor for all candidates)</li>
-                    <li><span style="color: #ef4444; margin-right: 0.5rem;">▪</span> Capped at 100%</li>
+                <div style="background: rgba(16,185,129,0.08); border: 1px solid rgba(16,185,129,0.28); border-radius: 8px; padding: 1rem 1.5rem; color: #10b981; font-family: 'Fira Code', monospace; font-size: 0.875rem; margin-bottom: 1.25rem; font-weight: 600;">
+                    Hiring Probability = Math.min(Math.round((Skill Match × 0.60) + (Experience Score × 0.20) + (Resume Completeness × 0.20)), 100)
+                </div>
+                <ul style="list-style-type: none; padding: 0; color: var(--text-muted); font-size: 0.875rem; line-height: 1.9; margin: 0;">
+                    <li><span style="color: #10b981; margin-right: 0.5rem;">▪</span> <strong>Skill Match Component (60%):</strong> Percentage of job <code>requiredSkills</code> satisfied by the candidate profile.</li>
+                    <li><span style="color: #10b981; margin-right: 0.5rem;">▪</span> <strong>Experience Score (20%) — <code>calculateExperienceScore()</code>:</strong> Extracts numeric years via regex <code>/(\d+)/g</code>. Returns <code>100</code> if <code>requiredMin === 0</code> or <code>studentYears &gt;= requiredMin</code>, <code>20</code> floor if <code>0</code> yrs, else <code>Math.round((studentYears / requiredMin) × 100)</code>.</li>
+                    <li><span style="color: #10b981; margin-right: 0.5rem;">▪</span> <strong>Resume Completeness (20%) — <code>calculateResumeCompleteness()</code>:</strong> Weighted 100-point rubric: <code>phone (10%)</code> + <code>education (15%)</code> + <code>experience (20%)</code> + <code>location (5%)</code> + <code>resumeUrl (20%)</code> + <code>skills (20%)</code> + <code>projects (10%)</code>.</li>
+                    <li><span style="color: #10b981; margin-right: 0.5rem;">▪</span> <strong>Recommendation Classifier Thresholds:</strong> <code>&gt;= 85%</code> → <strong>High</strong> (green) · <code>60% – 84%</code> → <strong>Medium</strong> (yellow) · <code>&lt; 60%</code> → <strong>Low</strong> (red).</li>
+                </ul>
+            </div>
+
+            <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2rem 2.5rem; margin-bottom: 1.5rem;">
+                <h2 style="font-size: 1.45rem; font-weight: 700; margin: 0 0 0.5rem; color: var(--text-main);">3. AI Resume Screening &amp; Auto-Shortlist Engine</h2>
+                <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.25rem;">
+                    <span style="display: inline-block; background: var(--bg-muted); border: 1px solid var(--border-color); padding: 0.2rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: var(--text-muted);">Shikha's Module</span>
+                    <span style="display: inline-block; background: rgba(139,92,246,0.1); padding: 0.2rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #8b5cf6; font-family: 'Fira Code', monospace;">server/routes/applications.js → POST /:id/ai-screening</span>
+                </div>
+                <div style="background: rgba(139,92,246,0.08); border: 1px solid rgba(139,92,246,0.28); border-radius: 8px; padding: 1rem 1.5rem; color: #8b5cf6; font-family: 'Fira Code', monospace; font-size: 0.875rem; margin-bottom: 1.25rem; font-weight: 600;">
+                    AI Fit Score = Math.round((skillMatch × 0.60) + ((profile.resumeScore || 70) × 0.40))
+                </div>
+                <ul style="list-style-type: none; padding: 0; color: var(--text-muted); font-size: 0.875rem; line-height: 1.9; margin: 0;">
+                    <li><span style="color: #8b5cf6; margin-right: 0.5rem;">▪</span> <strong>Automated Summary Tiers:</strong> <code>&gt;= 75</code> (Top-tier / Immediate technical round) · <code>50 – 74</code> (Promising / Worth evaluating) · <code>&lt; 50</code> (Low match / High skill delta).</li>
+                    <li><span style="color: #8b5cf6; margin-right: 0.5rem;">▪</span> <strong>Auto-Shortlist Trigger:</strong> When <code>autoShortlist === true</code> and <code>recommendationScore &gt;= 70</code> on a <code>'new'</code> application, status advances automatically to <code>'shortlisted'</code>.</li>
+                    <li><span style="color: #8b5cf6; margin-right: 0.5rem;">▪</span> <strong>Structured Output:</strong> Generates top 3 matched-skill strengths, project count highlights, and explicit missing-skill gap bullets.</li>
+                </ul>
+            </div>
+
+            <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2rem 2.5rem; margin-bottom: 1.5rem;">
+                <h2 style="font-size: 1.45rem; font-weight: 700; margin: 0 0 0.5rem; color: var(--text-main);">4. Admin Top Performers Composite Ranking</h2>
+                <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.25rem;">
+                    <span style="display: inline-block; background: var(--bg-muted); border: 1px solid var(--border-color); padding: 0.2rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: var(--text-muted);">Sunny's Module</span>
+                    <span style="display: inline-block; background: rgba(59,130,246,0.1); padding: 0.2rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #3b82f6; font-family: 'Fira Code', monospace;">server/routes/admin.js → GET /api/admin/top-performers</span>
+                </div>
+                <div style="background: rgba(59,130,246,0.08); border: 1px solid rgba(59,130,246,0.28); border-radius: 8px; padding: 1rem 1.5rem; color: #3b82f6; font-family: 'Fira Code', monospace; font-size: 0.875rem; margin-bottom: 1.25rem; font-weight: 600;">
+                    Composite Score = Math.round((resumeScore × 0.30) + (skillScore × 0.30) + (projectScore × 0.20) + (completionPct × 0.20))
+                </div>
+                <ul style="list-style-type: none; padding: 0; color: var(--text-muted); font-size: 0.875rem; line-height: 1.9; margin: 0;">
+                    <li><span style="color: #3b82f6; margin-right: 0.5rem;">▪</span> <strong>Skill Saturation Score:</strong> <code>skillScore = Math.min(skills.length × 15, 100)</code> (caps at 7+ skills).</li>
+                    <li><span style="color: #3b82f6; margin-right: 0.5rem;">▪</span> <strong>Project Portfolio Score:</strong> <code>projectScore = Math.min(projects.length × 25, 100)</code> (caps at 4+ projects).</li>
+                    <li><span style="color: #3b82f6; margin-right: 0.5rem;">▪</span> <strong>Profile Completion Rate:</strong> <code>completionPct = Math.round((filled / 6) × 100)</code> across phone, education, experience, location, resumeUrl, and skills.</li>
+                </ul>
+            </div>
+
+            <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2rem 2.5rem; margin-bottom: 1.5rem;">
+                <h2 style="font-size: 1.45rem; font-weight: 700; margin: 0 0 0.5rem; color: var(--text-main);">5. Recruiter Auto-Recommendation &amp; Hiring Funnel Analytics</h2>
+                <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.25rem;">
+                    <span style="display: inline-block; background: var(--bg-muted); border: 1px solid var(--border-color); padding: 0.2rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: var(--text-muted);">Shikha &amp; Suraj's Module</span>
+                    <span style="display: inline-block; background: rgba(245,158,11,0.1); padding: 0.2rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #d97706; font-family: 'Fira Code', monospace;">server/routes/applications.js → /recommended &amp; /funnel-analytics</span>
+                </div>
+                <div style="background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.28); border-radius: 8px; padding: 1rem 1.5rem; color: #d97706; font-family: 'Fira Code', monospace; font-size: 0.84rem; margin-bottom: 1.25rem; font-weight: 600;">
+                    shortlistRate = ((shortlisted + interview + selected) / total) × 100 · interviewToOfferRate = (selected / (interview + selected)) × 100
+                </div>
+                <ul style="list-style-type: none; padding: 0; color: var(--text-muted); font-size: 0.875rem; line-height: 1.9; margin: 0;">
+                    <li><span style="color: #d97706; margin-right: 0.5rem;">▪</span> <strong>Talent Pool Top-10 Finder:</strong> Evaluates every <code>StudentProfile</code> in MongoDB against the job's skills/experience, sorts by <code>hiringProbability</code> descending, returns top 10, and flags <code>alreadyApplied</code>.</li>
+                    <li><span style="color: #d97706; margin-right: 0.5rem;">▪</span> <strong>Scorecard Auto-Advancement:</strong> Saving an interview scorecard with <code>strong_hire</code> / <code>hire</code> transitions <code>interview → selected</code>; <code>no_hire</code> / <code>strong_no_hire</code> transitions to <code>rejected</code>.</li>
+                </ul>
+            </div>
+
+            <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2rem 2.5rem; margin-bottom: 1.5rem;">
+                <h2 style="font-size: 1.45rem; font-weight: 700; margin: 0 0 0.5rem; color: var(--text-main);">6. Smart "Similar Question" Daily Streak Recommender</h2>
+                <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.25rem;">
+                    <span style="display: inline-block; background: var(--bg-muted); border: 1px solid var(--border-color); padding: 0.2rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: var(--text-muted);">Reenu's Module</span>
+                    <span style="display: inline-block; background: rgba(236,72,153,0.1); padding: 0.2rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #ec4899; font-family: 'Fira Code', monospace;">js/student-dashboard.js → findSimilarCodingProblem()</span>
+                </div>
+                <div style="background: rgba(236,72,153,0.08); border: 1px solid rgba(236,72,153,0.28); border-radius: 8px; padding: 1rem 1.5rem; color: #ec4899; font-family: 'Fira Code', monospace; font-size: 0.85rem; margin-bottom: 1.25rem; font-weight: 600;">
+                    Similarity Score = TopicMatch (+60 / +35) + TagOverlap (+20 × tags) + DifficultyStep (+25 / +15) + CompanyMatch (+10)
+                </div>
+                <ul style="list-style-type: none; padding: 0; color: var(--text-muted); font-size: 0.875rem; line-height: 1.9; margin: 0;">
+                    <li><span style="color: #ec4899; margin-right: 0.5rem;">▪</span> <strong>Exclusion Filter:</strong> Excludes all IDs present in <code>hireprep_solved_coding</code> and <code>hireprep_solved_history</code> across the 210 coding challenges.</li>
+                    <li><span style="color: #ec4899; margin-right: 0.5rem;">▪</span> <strong>Progressive Stepping:</strong> Prioritizes step-up progression (e.g., <em>Two Sum [Easy, Arrays &amp; Hashing]</em> → <em>Group Anagrams [Medium, Arrays &amp; Hashing]</em>).</li>
+                    <li><span style="color: #ec4899; margin-right: 0.5rem;">▪</span> <strong>Real-Time Streak Sync:</strong> Passing all test cases in <code>question-detail.html</code> appends to history, updates <code>hs_submissions</code>, and advances daily goal pills.</li>
+                </ul>
+            </div>
+
+            <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2rem 2.5rem;">
+                <h2 style="font-size: 1.45rem; font-weight: 700; margin: 0 0 0.5rem; color: var(--text-main);">7. Resume Parser &amp; Multi-Language Code Judge Engine</h2>
+                <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.25rem;">
+                    <span style="display: inline-block; background: var(--bg-muted); border: 1px solid var(--border-color); padding: 0.2rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: var(--text-muted);">Suraj &amp; Reenu's Module</span>
+                    <span style="display: inline-block; background: rgba(6,182,212,0.1); padding: 0.2rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #0891b2; font-family: 'Fira Code', monospace;">js/resume-builder.js &amp; server/routes/execute.js</span>
+                </div>
+                <ul style="list-style-type: none; padding: 0; color: var(--text-muted); font-size: 0.875rem; line-height: 1.9; margin: 0;">
+                    <li><span style="color: #0891b2; margin-right: 0.5rem;">▪</span> <strong>Resume Text &amp; LaTeX Extraction (<code>parseAndPopulateResume</code>):</strong> Extracts Email, Phone, LinkedIn/GitHub handles, role titles (11 roles), 32-skill dictionary tokens via word-boundary regex (<code>\b</code>), and syncs Overleaf LaTeX ↔ Live A4 preview.</li>
+                    <li><span style="color: #0891b2; margin-right: 0.5rem;">▪</span> <strong>3-Language Live Code Execution:</strong> Executes <strong>Python 3</strong> (<code>python_runner.py</code>), <strong>Java 17</strong> (<code>JavaRunner.java</code> + <code>ListNode</code>/<code>TreeNode</code> helpers), and <strong>C++ 20</strong> (<code>cpp_runner.js</code>) via child processes with a <code>4.0s</code> Time Limit Exceeded (TLE) kill guard.</li>
+                    <li><span style="color: #0891b2; margin-right: 0.5rem;">▪</span> <strong>Automated Error Diagnostics (<code>server/utils/diagnostics.js</code>):</strong> Parses compiler/runtime stderr line numbers and emits actionable debugging steps and formatted code frames.</li>
                 </ul>
             </div>
         </div>
@@ -958,156 +1084,147 @@
         <!-- Auth & Security Tab -->
         <div id="tab-auth" class="tab-content" style="display: none;">
             <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2.5rem;">
-                <h2 style="font-size: 1.5rem; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 2rem;">
-                    <span style="color: var(--primary);">🛡</span> Auth & Security
+                <h2 style="font-size: 1.5rem; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1.5rem;">
+                    <span style="color: var(--primary);">🛡️</span> Authentication, RBAC &amp; Security Controls
                 </h2>
-                <ul style="list-style-type: disc; padding-left: 1.5rem; color: var(--text-muted); font-size: 0.875rem; line-height: 2;">
-                    <li><strong>JWT Authentication:</strong> Secure token-based authentication for all protected routes.</li>
-                    <li><strong>Role-Based Access Control (RBAC):</strong> Strict separation between Student, Recruiter, and Admin endpoints.</li>
-                    <li><strong>Password Hashing:</strong> Bcrypt implementation for secure password storage.</li>
-                    <li><strong>Google OAuth:</strong> Integration for fast and secure social login.</li>
-                </ul>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem;">
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem; background: var(--bg-muted);">
+                        <h3 style="margin: 0 0 0.5rem; font-size: 1rem; color: var(--text-main);">🔐 Password Hashing &amp; Sanitization</h3>
+                        <p style="margin: 0; font-size: 0.84rem; color: var(--text-muted); line-height: 1.6;">Passwords are hashed via <code>bcryptjs</code> (12 salt rounds) in <code>User.pre('save')</code>. <code>User.toJSON()</code> strips <code>password</code>, <code>emailOtp</code>, and <code>emailOtpExpires</code> from all API responses.</p>
+                    </div>
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem; background: var(--bg-muted);">
+                        <h3 style="margin: 0 0 0.5rem; font-size: 1rem; color: var(--text-main);">🎟️ JWT &amp; Role-Based Guards</h3>
+                        <p style="margin: 0; font-size: 0.84rem; color: var(--text-muted); line-height: 1.6;">Signed JWT tokens (7-day expiry) verified by <code>auth</code> middleware. Endpoints enforce <code>roleCheck('student'|'recruiter'|'admin'|'sub-admin')</code> plus 7 granular sub-admin permissions.</p>
+                    </div>
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem; background: var(--bg-muted);">
+                        <h3 style="margin: 0 0 0.5rem; font-size: 1rem; color: var(--text-main);">🔑 Admin Secret Key, OTP &amp; Google OAuth</h3>
+                        <p style="margin: 0; font-size: 0.84rem; color: var(--text-muted); line-height: 1.6;">Admin creation/login requires Master Secret Key validation. Supports 6-digit Email OTP verification (10-min TTL) and Google OAuth 2.0 social authentication.</p>
+                    </div>
+                    <div style="border: 1px solid var(--border-color); border-radius: 10px; padding: 1.25rem; background: var(--bg-muted);">
+                        <h3 style="margin: 0 0 0.5rem; font-size: 1rem; color: var(--text-main);">🧱 Helmet CSP, Rate Limits &amp; Upload Guard</h3>
+                        <p style="margin: 0; font-size: 0.84rem; color: var(--text-muted); line-height: 1.6;"><code>helmet</code> Content Security Policy, <code>express-rate-limit</code> (50 requests per 15 minutes on <code>/api/auth</code>), <code>express-validator</code> input sanitization, and referer-checked <code>/uploads</code> route.</p>
+                    </div>
+                </div>
             </div>
         </div>
 
         <!-- Pages & Routes Tab -->
         <div id="tab-routes" class="tab-content" style="display: none;">
             <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2.5rem;">
-                <h2 style="font-size: 1.5rem; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 2rem;">
-                    <span style="color: var(--primary);">📄</span> Application Routes
+                <h2 style="font-size: 1.5rem; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                    <span style="color: var(--primary);">📄</span> Application Pages, Routes &amp; Module Ownership
                 </h2>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 2rem;">Actual static frontend routes paired with verified HirePrep team member ownership.</p>
 
                 <div style="display: flex; flex-direction: column; gap: 1rem;">
-                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
-                        <div style="display: flex; align-items: center; gap: 1.5rem;">
-                            <span style="background: #f1f5f9; color: #64748b; padding: 0.2rem 0.6rem; border-radius: 6px; font-family: monospace; font-size: 0.875rem;">/</span>
+                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color); gap: 1rem; flex-wrap: wrap;">
+                        <div style="display: flex; align-items: center; gap: 1.25rem;">
+                            <span style="background: var(--bg-muted); color: var(--text-main); border: 1px solid var(--border-color); padding: 0.25rem 0.65rem; border-radius: 6px; font-family: 'Fira Code', monospace; font-size: 0.82rem;">/index.html</span>
                             <div>
-                                <div style="font-weight: 600; color: #1e293b; font-size: 1rem;">Index</div>
-                                <div style="font-size: 0.875rem; color: var(--text-muted);">Landing page with hero, stats, features, how-it-works</div>
+                                <div style="font-weight: 700; color: var(--text-main); font-size: 0.98rem;">Landing Page</div>
+                                <div style="font-size: 0.85rem; color: var(--text-muted);">Platform overview, live stats, role navigation &amp; sample previews</div>
                             </div>
                         </div>
-                        <span style="background: white; border: 1px solid var(--border-color); padding: 0.2rem 0.6rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #64748b;">All</span>
+                        <span style="background: var(--bg-muted); border: 1px solid var(--border-color); padding: 0.25rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: var(--text-main);">Suraj / All Team</span>
                     </div>
 
-                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
-                        <div style="display: flex; align-items: center; gap: 1.5rem;">
-                            <span style="background: #f1f5f9; color: #64748b; padding: 0.2rem 0.6rem; border-radius: 6px; font-family: monospace; font-size: 0.875rem;">/auth</span>
+                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color); gap: 1rem; flex-wrap: wrap;">
+                        <div style="display: flex; align-items: center; gap: 1.25rem;">
+                            <span style="background: var(--bg-muted); color: var(--text-main); border: 1px solid var(--border-color); padding: 0.25rem 0.65rem; border-radius: 6px; font-family: 'Fira Code', monospace; font-size: 0.82rem;">/frontend/auth.html</span>
                             <div>
-                                <div style="font-weight: 600; color: #1e293b; font-size: 1rem;">AuthPage</div>
-                                <div style="font-size: 0.875rem; color: var(--text-muted);">Login & signup with role selection, admin setup button</div>
+                                <div style="font-weight: 700; color: var(--text-main); font-size: 0.98rem;">Unified Auth Portal</div>
+                                <div style="font-size: 0.85rem; color: var(--text-muted);">Student, Recruiter &amp; Admin login/register, Email OTP, Google OAuth</div>
                             </div>
                         </div>
-                        <span style="background: white; border: 1px solid var(--border-color); padding: 0.2rem 0.6rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #64748b;">Shikha/Sunny</span>
+                        <span style="background: rgba(59,130,246,0.1); border: 1px solid rgba(59,130,246,0.25); padding: 0.25rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #3b82f6;">Suraj Kumar</span>
                     </div>
 
-                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
-                        <div style="display: flex; align-items: center; gap: 1.5rem;">
-                            <span style="background: #f1f5f9; color: #64748b; padding: 0.2rem 0.6rem; border-radius: 6px; font-family: monospace; font-size: 0.875rem;">/jobs</span>
+                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color); gap: 1rem; flex-wrap: wrap;">
+                        <div style="display: flex; align-items: center; gap: 1.25rem;">
+                            <span style="background: rgba(236,72,153,0.1); color: #ec4899; padding: 0.25rem 0.65rem; border-radius: 6px; font-family: 'Fira Code', monospace; font-size: 0.82rem;">/frontend/student/student-dashboard.html</span>
                             <div>
-                                <div style="font-weight: 600; color: #1e293b; font-size: 1rem;">JobSearchPage</div>
-                                <div style="font-size: 0.875rem; color: var(--text-muted);">Browse active jobs with filters, match scores, apply</div>
+                                <div style="font-weight: 700; color: var(--text-main); font-size: 0.98rem;">Student Dashboard</div>
+                                <div style="font-size: 0.85rem; color: var(--text-muted);">Daily coding streak &amp; similar challenge recommender, alerts, skill matrix, application tracker &amp; offer review modal</div>
                             </div>
                         </div>
-                        <span style="background: white; border: 1px solid var(--border-color); padding: 0.2rem 0.6rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #64748b;">Shikha/Sunny</span>
+                        <span style="background: rgba(236,72,153,0.1); border: 1px solid rgba(236,72,153,0.25); padding: 0.25rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #ec4899;">Reenu Yadav</span>
                     </div>
 
-                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
-                        <div style="display: flex; align-items: center; gap: 1.5rem;">
-                            <span style="background: #fef2f2; color: #ef4444; padding: 0.2rem 0.6rem; border-radius: 6px; font-family: monospace; font-size: 0.875rem;">/student/dashboard</span>
+                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color); gap: 1rem; flex-wrap: wrap;">
+                        <div style="display: flex; align-items: center; gap: 1.25rem;">
+                            <span style="background: rgba(236,72,153,0.1); color: #ec4899; padding: 0.25rem 0.65rem; border-radius: 6px; font-family: 'Fira Code', monospace; font-size: 0.82rem;">/frontend/student/practice.html &amp; question-detail.html</span>
                             <div>
-                                <div style="font-weight: 600; color: #1e293b; font-size: 1rem;">StudentDashboard</div>
-                                <div style="font-size: 0.875rem; color: var(--text-muted);">Student profile, skills, applications, prep progress</div>
+                                <div style="font-weight: 700; color: var(--text-main); font-size: 0.98rem;">Practice Hub &amp; Live Coding IDE</div>
+                                <div style="font-size: 0.85rem; color: var(--text-muted);">630 questions (210 Coding, 210 MCQ, 210 Aptitude), Ace IDE with Python 3 / Java 17 / C++ 20 judge &amp; solutions</div>
                             </div>
                         </div>
-                        <span style="background: white; border: 1px solid var(--border-color); padding: 0.2rem 0.6rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #64748b;">Shikha</span>
+                        <span style="background: rgba(236,72,153,0.1); border: 1px solid rgba(236,72,153,0.25); padding: 0.25rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #ec4899;">Reenu Yadav</span>
                     </div>
 
-                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
-                        <div style="display: flex; align-items: center; gap: 1.5rem;">
-                            <span style="background: #ecfdf5; color: #10b981; padding: 0.2rem 0.6rem; border-radius: 6px; font-family: monospace; font-size: 0.875rem;">/recruiter/dashboard</span>
+                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color); gap: 1rem; flex-wrap: wrap;">
+                        <div style="display: flex; align-items: center; gap: 1.25rem;">
+                            <span style="background: rgba(236,72,153,0.1); color: #ec4899; padding: 0.25rem 0.65rem; border-radius: 6px; font-family: 'Fira Code', monospace; font-size: 0.82rem;">/frontend/student/jobs.html &amp; preparation.html &amp; mock-test.html</span>
                             <div>
-                                <div style="font-weight: 600; color: #1e293b; font-size: 1rem;">RecruiterDashboard</div>
-                                <div style="font-size: 0.875rem; color: var(--text-muted);">Post jobs, view ranked candidates, update status</div>
+                                <div style="font-weight: 700; color: var(--text-main); font-size: 0.98rem;">Jobs Board, Company Prep &amp; Mock Exams</div>
+                                <div style="font-size: 0.85rem; color: var(--text-muted);">AI match score preview &amp; 1-click apply, company prep paths, timed MCQ/Aptitude mock test simulator</div>
                             </div>
                         </div>
-                        <span style="background: white; border: 1px solid var(--border-color); padding: 0.2rem 0.6rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #64748b;">Reenu</span>
+                        <span style="background: rgba(236,72,153,0.1); border: 1px solid rgba(236,72,153,0.25); padding: 0.25rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #ec4899;">Reenu Yadav</span>
                     </div>
 
-                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
-                        <div style="display: flex; align-items: center; gap: 1.5rem;">
-                            <span style="background: #fef2f2; color: #ef4444; padding: 0.2rem 0.6rem; border-radius: 6px; font-family: monospace; font-size: 0.875rem;">/preparation</span>
+                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color); gap: 1rem; flex-wrap: wrap;">
+                        <div style="display: flex; align-items: center; gap: 1.25rem;">
+                            <span style="background: rgba(236,72,153,0.1); color: #ec4899; padding: 0.25rem 0.65rem; border-radius: 6px; font-family: 'Fira Code', monospace; font-size: 0.82rem;">/frontend/student/resume-builder.html &amp; student-profile.html</span>
                             <div>
-                                <div style="font-weight: 600; color: #1e293b; font-size: 1rem;">PreparationPage</div>
-                                <div style="font-size: 0.875rem; color: var(--text-muted);">Company-wise questions, roadmaps, progress tracking</div>
+                                <div style="font-weight: 700; color: var(--text-main); font-size: 0.98rem;">Overleaf Resume Builder &amp; Profile Matrix</div>
+                                <div style="font-size: 0.85rem; color: var(--text-muted);">Dual-mode LaTeX/Visual builder with single-page A4 PDF export, PDF/DOCX text parser, skill &amp; project editor</div>
                             </div>
                         </div>
-                        <span style="background: white; border: 1px solid var(--border-color); padding: 0.2rem 0.6rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #64748b;">Shikha</span>
+                        <span style="background: rgba(59,130,246,0.1); border: 1px solid rgba(59,130,246,0.25); padding: 0.25rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #3b82f6;">Reenu Yadav &amp; Suraj Kumar</span>
                     </div>
 
-                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
-                        <div style="display: flex; align-items: center; gap: 1.5rem;">
-                            <span style="background: #fef2f2; color: #ef4444; padding: 0.2rem 0.6rem; border-radius: 6px; font-family: monospace; font-size: 0.875rem;">/company/:id</span>
+                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color); gap: 1rem; flex-wrap: wrap;">
+                        <div style="display: flex; align-items: center; gap: 1.25rem;">
+                            <span style="background: rgba(139,92,246,0.1); color: #8b5cf6; padding: 0.25rem 0.65rem; border-radius: 6px; font-family: 'Fira Code', monospace; font-size: 0.82rem;">/frontend/recruiter/recruiter-dashboard.html</span>
                             <div>
-                                <div style="font-weight: 600; color: #1e293b; font-size: 1rem;">CompanyDetailPage</div>
-                                <div style="font-size: 0.875rem; color: var(--text-muted);">Detailed company view with tabs for questions, roadmap, jobs</div>
+                                <div style="font-weight: 700; color: var(--text-main); font-size: 0.98rem;">Enterprise Recruiter Suite</div>
+                                <div style="font-size: 0.85rem; color: var(--text-muted);">Job posting, Kanban pipeline, AI screening, 1-5 star scorecards, coding challenge dispatcher, offer PDF generator &amp; funnel analytics</div>
                             </div>
                         </div>
-                        <span style="background: white; border: 1px solid var(--border-color); padding: 0.2rem 0.6rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #64748b;">Shikha</span>
+                        <span style="background: rgba(139,92,246,0.1); border: 1px solid rgba(139,92,246,0.25); padding: 0.25rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #8b5cf6;">Shikha Chaurasia</span>
                     </div>
 
-                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
-                        <div style="display: flex; align-items: center; gap: 1.5rem;">
-                            <span style="background: #fef2f2; color: #ef4444; padding: 0.2rem 0.6rem; border-radius: 6px; font-family: monospace; font-size: 0.875rem;">/profile/edit</span>
+                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color); gap: 1rem; flex-wrap: wrap;">
+                        <div style="display: flex; align-items: center; gap: 1.25rem;">
+                            <span style="background: rgba(16,185,129,0.1); color: #10b981; padding: 0.25rem 0.65rem; border-radius: 6px; font-family: 'Fira Code', monospace; font-size: 0.82rem;">/frontend/admin/admin-dashboard.html</span>
                             <div>
-                                <div style="font-weight: 600; color: #1e293b; font-size: 1rem;">ProfileEditPage</div>
-                                <div style="font-size: 0.875rem; color: var(--text-muted);">Edit profile, skills, resume upload, AI analysis</div>
+                                <div style="font-weight: 700; color: var(--text-main); font-size: 0.98rem;">Admin Control Center (17 Sections)</div>
+                                <div style="font-size: 0.85rem; color: var(--text-muted);">Users &amp; sub-admin RBAC, company verification, Question CMS CRUD, Top Performers ranking, notifications, health &amp; CSV export</div>
                             </div>
                         </div>
-                        <span style="background: white; border: 1px solid var(--border-color); padding: 0.2rem 0.6rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #64748b;">Shikha/Sunny</span>
+                        <span style="background: rgba(16,185,129,0.1); border: 1px solid rgba(16,185,129,0.25); padding: 0.25rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #10b981;">Sunny Kumar &amp; Suraj Kumar</span>
                     </div>
 
-                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
-                        <div style="display: flex; align-items: center; gap: 1.5rem;">
-                            <span style="background: #ecfdf5; color: #10b981; padding: 0.2rem 0.6rem; border-radius: 6px; font-family: monospace; font-size: 0.875rem;">/admin</span>
+                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color); gap: 1rem; flex-wrap: wrap;">
+                        <div style="display: flex; align-items: center; gap: 1.25rem;">
+                            <span style="background: var(--bg-muted); color: var(--text-main); border: 1px solid var(--border-color); padding: 0.25rem 0.65rem; border-radius: 6px; font-family: 'Fira Code', monospace; font-size: 0.82rem;">/team.html</span>
                             <div>
-                                <div style="font-weight: 600; color: #1e293b; font-size: 1rem;">AdminDashboard</div>
-                                <div style="font-size: 0.875rem; color: var(--text-muted);">Manage users, jobs, questions, companies, admin roles</div>
+                                <div style="font-weight: 700; color: var(--text-main); font-size: 0.98rem;">Team Profiles Page</div>
+                                <div style="font-size: 0.85rem; color: var(--text-muted);">Team member profiles, GitHub links, tech stacks &amp; contribution links</div>
                             </div>
                         </div>
-                        <span style="background: white; border: 1px solid var(--border-color); padding: 0.2rem 0.6rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #64748b;">Reenu</span>
+                        <span style="background: var(--bg-muted); border: 1px solid var(--border-color); padding: 0.25rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: var(--text-main);">All Team</span>
                     </div>
 
-                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
-                        <div style="display: flex; align-items: center; gap: 1.5rem;">
-                            <span style="background: #f1f5f9; color: #64748b; padding: 0.2rem 0.6rem; border-radius: 6px; font-family: monospace; font-size: 0.875rem;">/notifications</span>
+                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 0.5rem; gap: 1rem; flex-wrap: wrap;">
+                        <div style="display: flex; align-items: center; gap: 1.25rem;">
+                            <span style="background: var(--bg-muted); color: var(--text-main); border: 1px solid var(--border-color); padding: 0.25rem 0.65rem; border-radius: 6px; font-family: 'Fira Code', monospace; font-size: 0.82rem;">/docs.html</span>
                             <div>
-                                <div style="font-weight: 600; color: #1e293b; font-size: 1rem;">NotificationsPage</div>
-                                <div style="font-size: 0.875rem; color: var(--text-muted);">In-app notification inbox with real-time updates</div>
+                                <div style="font-weight: 700; color: var(--text-main); font-size: 0.98rem;">Project Architecture &amp; Technical Docs</div>
+                                <div style="font-size: 0.85rem; color: var(--text-muted);">System architecture, 9-model class diagram, workflows, schema, algorithms, APIs &amp; security</div>
                             </div>
                         </div>
-                        <span style="background: white; border: 1px solid var(--border-color); padding: 0.2rem 0.6rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #64748b;">Sunny</span>
-                    </div>
-
-                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
-                        <div style="display: flex; align-items: center; gap: 1.5rem;">
-                            <span style="background: #f1f5f9; color: #64748b; padding: 0.2rem 0.6rem; border-radius: 6px; font-family: monospace; font-size: 0.875rem;">/team</span>
-                            <div>
-                                <div style="font-weight: 600; color: #1e293b; font-size: 1rem;">TeamPage</div>
-                                <div style="font-size: 0.875rem; color: var(--text-muted);">Team member profiles with contributions and links</div>
-                            </div>
-                        </div>
-                        <span style="background: white; border: 1px solid var(--border-color); padding: 0.2rem 0.6rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #64748b;">All</span>
-                    </div>
-
-                    <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: none;">
-                        <div style="display: flex; align-items: center; gap: 1.5rem;">
-                            <span style="background: #f1f5f9; color: #64748b; padding: 0.2rem 0.6rem; border-radius: 6px; font-family: monospace; font-size: 0.875rem;">/docs</span>
-                            <div>
-                                <div style="font-weight: 600; color: #1e293b; font-size: 1rem;">ProjectDocsPage</div>
-                                <div style="font-size: 0.875rem; color: var(--text-muted);">Technical documentation, schema, APIs, algorithms</div>
-                            </div>
-                        </div>
-                        <span style="background: white; border: 1px solid var(--border-color); padding: 0.2rem 0.6rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #64748b;">Suraj</span>
+                        <span style="background: rgba(59,130,246,0.1); border: 1px solid rgba(59,130,246,0.25); padding: 0.25rem 0.75rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; color: #3b82f6;">Suraj Kumar</span>
                     </div>
                 </div>
             </div>

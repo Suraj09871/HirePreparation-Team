@@ -487,9 +487,9 @@ function renderMatching(c) {
                 <div style="background:var(--bg-muted);border-radius:12px;padding:1.25rem;border:1px solid var(--border-color);">
                     <h4 style="margin:0 0 0.75rem 0;color:var(--text-main);">Recommendation Labels</h4>
                     <div style="font-size:0.85rem;color:var(--text-muted);line-height:1.8;">
-                        <div>• <b style="color:#10b981;">High Match (75-100%)</b>: Top candidate match</div>
-                        <div>• <b style="color:#f59e0b;">Medium Match (50-74%)</b>: Partial skill alignment</div>
-                        <div>• <b style="color:#ef4444;">Low Match (<50%)</b>: Missing key requirements</div>
+                        <div>• <b style="color:#10b981;">High Match (85-100%)</b>: Top candidate match</div>
+                        <div>• <b style="color:#f59e0b;">Medium Match (60-84%)</b>: Partial skill alignment</div>
+                        <div>• <b style="color:#ef4444;">Low Match (<60%)</b>: Missing key requirements</div>
                     </div>
                 </div>
             </div>

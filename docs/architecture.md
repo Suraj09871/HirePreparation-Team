@@ -129,9 +129,9 @@ The platform features a proprietary candidate-to-job matching algorithm that eva
 - **Experience Score (20%):** Evaluates the candidate's years of experience against the job's required experience, capping out at 100 points.
 - **Resume Completeness (20%):** Weighted check for the presence of key fields (education, projects, etc.), capping out at 100 points.
 - **Final Output Labels:**
-  - **High:** ≥ 70%
-  - **Medium:** 40% - 69%
-  - **Low:** < 40%
+  - **High:** ≥ 85%
+  - **Medium:** 60% - 84%
+  - **Low:** < 60%
 
 ## 5. API Routes Summary
 
